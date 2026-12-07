@@ -6,9 +6,13 @@
 
 SHA256SUMS.txt lists the checksums of the 18 full archive parts.
 
+## Download the core results
+
+[Download Sanqi_Core_Results.zip](https://github.com/19172786255/myq22/raw/refs/heads/sanqi-results/Sanqi_Final_Experiments/Sanqi_Core_Results.zip).
+
 ## Download the complete archive
 
-Download the 18 parts from the [Sanqi Results release](https://github.com/19172786255/myq22/releases/tag/sanqi-results-v1). Save them in the same directory and concatenate in order.
+The full archive upload is pending. Once published, download the 18 parts from the [Sanqi Results release](https://github.com/19172786255/myq22/releases/tag/sanqi-results-v1). Save them in the same directory and concatenate in order.
 
 ```sh
 cat Sanqi_Final_Experiments.zip.part* > Sanqi_Final_Experiments.zip
