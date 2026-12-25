@@ -1,0 +1,15 @@
+1798217858.3246171 epoch=1 objective_sum=18.53479
+1798217868.7394676 epoch=2 objective_sum=15.49154
+1798217877.377331 epoch=3 objective_sum=14.33639
+1798217898.7027261 epoch=5 objective_sum=13.12562
+1798217956.22421 epoch=10 objective_sum=11.53460
+1798218009.722237 epoch=15 objective_sum=10.58757
+1798218041.3218222 epoch=20 objective_sum=9.90032
+1798218077.229118 epoch=25 objective_sum=9.33098
+1798218108.5834193 epoch=30 objective_sum=8.88235
+1798218136.6902657 epoch=35 objective_sum=8.50776
+1798218162.9348533 epoch=40 objective_sum=8.15248
+1798218174.6979306 epoch=42 objective_sum=8.15264
+matrices/A7_3.npz
+matrices/A6_3.npz
+matrices/Residual_3.npz
