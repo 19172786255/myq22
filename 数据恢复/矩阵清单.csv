@@ -532,7 +532,7 @@ Zeisel,AutoClass,40%,待归档,,,,,,
 Zeisel,GE-Impute,40%,待归档,,,,,,
 Zeisel,DeepImpute,40%,待归档,,,,,,
 Zeisel,scImpute,40%,待归档,,,,,,
-Zeisel,CCI,40%,待归档,,,,,,
+Zeisel,CCI,40%,已归档,0.8085242978294477,16.729011993782695,3.0136004801998966,Zeisel/插补矩阵/40%/CCI.npz,b319984873e4f9ef9f1a673610a593adf913c64a61cec367dce6233fcee8f002,59eabca89c9fbfe11b50196d66a8ad0e392f6fe987db55524fd9917e1b35b2f0
 Zeisel,MAGIC,40%,待归档,,,,,,
 Zeisel,FRMC,40%,待归档,,,,,,
 Zeisel,I-Impute,40%,待归档,,,,,,
