@@ -26,6 +26,13 @@ else:
  for k in ('路径','输入SHA256','预测SHA256'):df[k]=''
 assert len(df)==540 and not df.duplicated(['数据集','方法','遮蔽率']).any()
 changes=set()
+for old,new in [('AGImpute','ALRA'),('scDDI','DrImpute')]:
+ mask=df['方法'].eq(old)
+ if mask.any():
+  assert mask.sum()==36 and df.loc[mask,'状态'].eq('待归档').all() and not df['方法'].eq(new).any()
+  changes.update(df.loc[mask,'数据集'])
+  df.loc[mask,'方法']=new
+assert df.groupby('方法').size().eq(36).all() and df['方法'].nunique()==15
 batch_bytes=0
 last_name=None
 last_input=None

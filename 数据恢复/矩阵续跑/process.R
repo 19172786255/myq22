@@ -14,11 +14,6 @@ for(f in list.files("scImpute/R",full.names=T))source(f)
 read.csv=function(...)utils::read.csv(...,check.names=FALSE)
 scimpute(args[2],out_dir=paste0(args[3],'/'),Kcluster=5,ncores=1)
 v=as.matrix(read.csv(file.path(args[3],'scimpute_count.csv'),row.names=1))
-}else{
-library(MASS)
-for(f in c('Function_GNM','Formula_PNB','param.est.pnb','drop.prob.pnb','prob.dropout'))source(paste0('scDDI/R/',f,'.R'))
-v=prob.dropout(input=x,is.count=all(x==floor(x)),offsets=log(colSums(x)),mcore=1)
-v[is.na(v)]=0
-}
+}else stop('Unsupported method')
 stopifnot(identical(dimnames(v),dimnames(x)),all(is.finite(v)))
 writeBin(as.double(v),file.path(args[3],'result'))

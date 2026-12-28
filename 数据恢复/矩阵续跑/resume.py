@@ -2,15 +2,15 @@ import numpy as np,pandas as pd,os,sys,tempfile,random,subprocess
 from pathlib import Path
 data=Path('../myq22/数据恢复')
 def run(m,f,a,t):
- x=a.values.copy()
- if m not in ("scImpute","scDDI","CCI","AGImpute","DeepImpute"):
+ if m in ('ALRA','DrImpute'):
+  subprocess.run(['r/bin/Rscript','code/replacements.R',m,str(f),t],check=True)
+  return np.fromfile(t+'/result').reshape(a.shape,order='F')
+ if m in ('AGImpute','scDDI'):raise ValueError('Retired method')
+ if m not in ("scImpute","CCI","DeepImpute"):
   from others import run as other
   result=other(m,a,f)
   if isinstance(result,pd.DataFrame):assert result.index.equals(a.index) and result.columns.equals(a.columns)
   return result
- if m=='AGImpute':
-  from ag import ag
-  return ag(a)
  if m=='DeepImpute':
   import tensorflow as tf
   tf.keras.utils.set_random_seed(42)
@@ -24,25 +24,7 @@ def run(m,f,a,t):
   return v.values
  subprocess.run(['r/bin/Rscript','process.R',m,str(f),t],check=True)
  dp=np.fromfile(t+'/result').reshape(a.shape,order='F')
- if m!='scDDI':return dp
- assert np.any(dp>0)
- z=np.log2(1+x)
- c=(dp<=.5).astype(float)
- w=1-c.mean(1,keepdims=True)
- u=z*c
- cross=z.T@(z*w)+u.T@(u*(1-w))
- sq=(z*z*w).sum(0)[:,None]+(u*u*(1-w)).T@c
- sim=cross/np.sqrt(sq*sq.T)
- np.fill_diagonal(sim,0)
- sim/=np.max(sim)
- peers=[np.where(row>.75)[0] for row in sim]
- for i,j in zip(*np.where(dp>.5)):
-  idx=peers[j]
-  if not len(idx):continue
-  if len(idx)<5:x[i,j]=round(x[i,idx].mean());continue
-  train=idx[np.random.permutation(len(idx))[int(np.ceil(len(idx)*.2)):]]
-  x[i,j]=x[i,train[np.lexsort((train,abs(train-j)))[0]]]
- return x
+ return dp
 m,name,p=sys.argv[1:]
 import fcntl
 Path('locks').mkdir(exist_ok=True)
