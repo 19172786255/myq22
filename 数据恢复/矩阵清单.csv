@@ -226,7 +226,7 @@ Mixture,scDDI,30%,待归档,,,,,,
 Mixture,Sanqi_CGCG,30%,待归档,,,,,,
 Mixture,AcImpute,40%,待归档,,,,,,
 Mixture,AGImpute,40%,待归档,,,,,,
-Mixture,CL-Impute,40%,待归档,,,,,,
+Mixture,CL-Impute,40%,已归档,0.9510207668801293,55.20813527399295,9.321082636035442,Mixture/插补矩阵/40%/CL-Impute.npz,33ca5993f0d3e4658bfd3e6f113f079d6a6b749f0179cef5bdb1666cee1b6f62,e4dc0aca62a22517ada810f1110d279f474215be77895b06259553e7f80d1c27
 Mixture,CDSImpute,40%,已归档,0.9530002995051431,54.20326116201161,9.23002169182678,Mixture/插补矩阵/40%/CDSImpute.npz,33ca5993f0d3e4658bfd3e6f113f079d6a6b749f0179cef5bdb1666cee1b6f62,493c01b66a99d9a2a26bd8d88ae86770439f360e660e39ea5d6a25a42b8151e9
 Mixture,AutoClass,40%,待归档,,,,,,
 Mixture,GE-Impute,40%,待归档,,,,,,
