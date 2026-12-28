@@ -13,3 +13,7 @@
 - CPU 实验设置。kNN-smoothing 用 k=15 并除以 15 将邻居总和转回单细胞尺度。FRMC 使用 log1p 和 fullSVT 后逆变换，不执行演示脚本附加的二次遮蔽。AutoClass 逆变换对数和文库大小。MAGIC、GE-Impute 用输入表达尺度。scImpute 用 Kcluster=5。DeepImpute 对有方差的目标基因建模，无法训练的常量保留输入。I-Impute 在大矩阵上省略权重为零的回归列。
 - 部分方法有适配，不能视为官方默认参数的性能。AcImpute 向量化扩散，将源码未初始化的跳过位置置零。AGImpute 使用 CPU、img_size=8、GAN 10 轮、batch 4、全基因候选，修正按基因列计算零比例的索引，逆变换 log1p 与每万计数归一化。CDSImpute 为依据作者 R 代码的 Python 实现，按原规则计算三种相似度并按细胞顺序填补，修正异常细胞下标和全局变量引用，过滤位置保留输入。scDDI 使用作者 R 概率模型（小数数据用 Gamma-Normal），向量化加权相似度，按无剪枝一维回归树的近邻规则加速预测，未逐项验证与原脚本等价。
 - CCI 已确认使用 wanlinjuan/CCI，按示例抽样 5 次，使用默认 4 类。CL-Impute 尚待核实代码，未以其他方法替代。
+
+## 中断后续跑
+
+在保留上述指标表的工作区，用 Python 3.12（需 numpy、pandas、openpyxl）将本目录下的 续跑 文件夹复制为 /workspace/recovery，仓库位于 /workspace/myq22。在 /workspace/recovery 执行 bash setup.sh 后，分别执行 bash queue.sh CCI、bash queue.sh DeepImpute、bash queue.sh AGImpute、bash queue.sh scImpute、bash queue.sh scDDI。python -B report.py 仅合并新生成的文件，保留历史记录。历史指标对应的原始预测数组没有提交。请勿直接用 evaluate.py 覆盖历史结果，它要求 pred 下有全部预测。CL-Impute 所给的 yuchen21-web/Imputation-for-scRNA-seq 地址目前返回 404，未运行。
