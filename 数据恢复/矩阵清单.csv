@@ -223,7 +223,7 @@ Mixture,FRMC,30%,待归档,,,,,,
 Mixture,I-Impute,30%,待归档,,,,,,
 Mixture,kNN-smoothing,30%,已归档,0.9042597880755755,1822.7317756779246,571.432406,Mixture/插补矩阵/30%/kNN-smoothing.npz,b2a8704d7ded23de77e428ed051a166bc26224ed962528e4ffe61fb55db24a12,d54bc27f61222ec3eea0a303e63bd91f3954894a38c2bbeefc191e086b860e61
 Mixture,scDDI,30%,待归档,,,,,,
-Mixture,Sanqi_CGCG,30%,待归档,,,,,,
+Mixture,Sanqi_CGCG,30%,已归档,0.9807227362912556,35.76130323495007,5.672078904378429,Mixture/插补矩阵/30%/Sanqi_CGCG.npz,b2a8704d7ded23de77e428ed051a166bc26224ed962528e4ffe61fb55db24a12,9b430cbfcda743aa8abad125ca8b6b56f737135e6a6d8bef2a6bfdfc931bfcea
 Mixture,AcImpute,40%,待归档,,,,,,
 Mixture,AGImpute,40%,待归档,,,,,,
 Mixture,CL-Impute,40%,已归档,0.9510207668801293,55.20813527399295,9.321082636035442,Mixture/插补矩阵/40%/CL-Impute.npz,33ca5993f0d3e4658bfd3e6f113f079d6a6b749f0179cef5bdb1666cee1b6f62,e4dc0aca62a22517ada810f1110d279f474215be77895b06259553e7f80d1c27
