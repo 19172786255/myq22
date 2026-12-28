@@ -121,7 +121,7 @@ Klein,scDDI,40%,待归档,,,,,,
 Klein,Sanqi_CGCG,40%,待归档,,,,,,
 Kolodziejczyk,AcImpute,10%,待归档,,,,,,
 Kolodziejczyk,AGImpute,10%,待归档,,,,,,
-Kolodziejczyk,CL-Impute,10%,待归档,,,,,,
+Kolodziejczyk,CL-Impute,10%,已归档,0.9795118132456618,1996.8731819792438,74.56979937171852,Kolodziejczyk/插补矩阵/10%/CL-Impute.npz,5a795816d4098056bf9931feea2ca44ae9d15090d7124db65dad8343eb7d03ee,6ea8f102c26d1a094322ce09848be1fc688a7dfcca77c53ee378a6ff9687df10
 Kolodziejczyk,CDSImpute,10%,已归档,0.9432342265148393,3293.9748484028437,102.64456985786018,Kolodziejczyk/插补矩阵/10%/CDSImpute.npz,5a795816d4098056bf9931feea2ca44ae9d15090d7124db65dad8343eb7d03ee,79e212b2c52e810fd6d4024cefb395cc256f2aecb84baddafd641e6d25b827ed
 Kolodziejczyk,AutoClass,10%,待归档,,,,,,
 Kolodziejczyk,GE-Impute,10%,已归档,0.938703947403723,3416.0960467318646,104.1462365664378,Kolodziejczyk/插补矩阵/10%/GE-Impute.npz,5a795816d4098056bf9931feea2ca44ae9d15090d7124db65dad8343eb7d03ee,933ad2825c997c4afbb08d848306b93cf5f5fc7fda83121a6930a1f6246091b3
