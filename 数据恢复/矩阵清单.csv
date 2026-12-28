@@ -220,7 +220,7 @@ Mixture,scImpute,30%,待归档,,,,,,
 Mixture,CCI,30%,待归档,,,,,,
 Mixture,MAGIC,30%,已归档,0.9612936699283682,74.74395087047871,21.48306579794619,Mixture/插补矩阵/30%/MAGIC.npz,b2a8704d7ded23de77e428ed051a166bc26224ed962528e4ffe61fb55db24a12,8a755e4fe8fab84c85bf57a98f6ebba018a87aa1d7b4f096f07f2540fa71c763
 Mixture,FRMC,30%,待归档,,,,,,
-Mixture,I-Impute,30%,待归档,,,,,,
+Mixture,I-Impute,30%,已归档,0.8348452247660507,97.71799593891468,16.687534204,Mixture/插补矩阵/30%/I-Impute.npz,b2a8704d7ded23de77e428ed051a166bc26224ed962528e4ffe61fb55db24a12,0fcbabb5eab4f481fdfa1880a75433de59c9162b40a6eebffccea07bab0c1bbb
 Mixture,kNN-smoothing,30%,已归档,0.9042597880755755,1822.7317756779246,571.432406,Mixture/插补矩阵/30%/kNN-smoothing.npz,b2a8704d7ded23de77e428ed051a166bc26224ed962528e4ffe61fb55db24a12,d54bc27f61222ec3eea0a303e63bd91f3954894a38c2bbeefc191e086b860e61
 Mixture,scDDI,30%,待归档,,,,,,
 Mixture,Sanqi_CGCG,30%,已归档,0.9807227362912556,35.76130323495007,5.672078904378429,Mixture/插补矩阵/30%/Sanqi_CGCG.npz,b2a8704d7ded23de77e428ed051a166bc26224ed962528e4ffe61fb55db24a12,9b430cbfcda743aa8abad125ca8b6b56f737135e6a6d8bef2a6bfdfc931bfcea
@@ -391,7 +391,7 @@ Type,scDDI,20%,待归档,,,,,,
 Type,Sanqi_CGCG,20%,待归档,,,,,,
 Type,AcImpute,30%,待归档,,,,,,
 Type,AGImpute,30%,待归档,,,,,,
-Type,CL-Impute,30%,待归档,,,,,,
+Type,CL-Impute,30%,已归档,0.9080732524335099,1109.6483631166598,87.52899754425357,Type/插补矩阵/30%/CL-Impute.npz,bbb1463e9c196efbf2b72f9bf113d5b099c6aac73f5091b216528fc04804e4b1,475d21934ee1b7c61246b946c806bc91f3bbaf45080456623f708d993247fc71
 Type,CDSImpute,30%,已归档,0.9096211097743574,1105.563672577601,83.88732579374587,Type/插补矩阵/30%/CDSImpute.npz,bbb1463e9c196efbf2b72f9bf113d5b099c6aac73f5091b216528fc04804e4b1,08117c3c315befa89265ae26bdf0603b398d8a18416bfcff5da32c463390db50
 Type,AutoClass,30%,待归档,,,,,,
 Type,GE-Impute,30%,待归档,,,,,,
