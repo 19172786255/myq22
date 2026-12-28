@@ -53,7 +53,7 @@ Dataset1,GE-Impute,40%,待归档,,,,,,
 Dataset1,DeepImpute,40%,待归档,,,,,,
 Dataset1,scImpute,40%,待归档,,,,,,
 Dataset1,CCI,40%,待归档,,,,,,
-Dataset1,MAGIC,40%,待归档,,,,,,
+Dataset1,MAGIC,40%,已归档,0.9518304063002243,89.54975701938642,27.536940444824047,Dataset1/插补矩阵/40%/MAGIC.npz,f5f9589e30dccb1114c4b737d96f24b95c2b6f0a3f8c7d2633593392cfcaaf84,11147c7e3313d66ba778b59450f195d54fdc98a271242a6b291c9c3cc60fd2d7
 Dataset1,FRMC,40%,待归档,,,,,,
 Dataset1,I-Impute,40%,待归档,,,,,,
 Dataset1,kNN-smoothing,40%,已归档,0.8823184034586311,1528.9532287503107,493.923402,Dataset1/插补矩阵/40%/kNN-smoothing.npz,f5f9589e30dccb1114c4b737d96f24b95c2b6f0a3f8c7d2633593392cfcaaf84,97f24f74b95a7e4f9cd45748ebedfe6c552807bb901e4a717041098eb672040a
