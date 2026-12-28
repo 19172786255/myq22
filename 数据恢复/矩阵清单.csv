@@ -110,7 +110,7 @@ Klein,CL-Impute,40%,待归档,,,,,,
 Klein,CDSImpute,40%,待归档,,,,,,
 Klein,AutoClass,40%,待归档,,,,,,
 Klein,GE-Impute,40%,待归档,,,,,,
-Klein,DeepImpute,40%,待归档,,,,,,
+Klein,DeepImpute,40%,已归档,0.945921918594358,2.9279572619092606,1.1134450092392991,Klein/插补矩阵/40%/DeepImpute.npz,80c8f4a3b08ff12b1e812272b7e62469306006db9b70b35702e38ecaff1f4e34,4507e2f058b35a5f4516dff1a8d7a787869ef0b5a03cc5a6cab6fdc7963d6c6d
 Klein,scImpute,40%,待归档,,,,,,
 Klein,CCI,40%,已归档,0.9276646674653285,3.3853898020950495,1.3649460949800243,Klein/插补矩阵/40%/CCI.npz,80c8f4a3b08ff12b1e812272b7e62469306006db9b70b35702e38ecaff1f4e34,7d5c865d8888c55931011c447c03f700b2065f683fd1662e5c7ef8b51a31344a
 Klein,MAGIC,40%,待归档,,,,,,
