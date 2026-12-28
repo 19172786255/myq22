@@ -482,7 +482,7 @@ ZINB,Sanqi_CGCG,40%,待归档,,,,,,
 Zeisel,AcImpute,10%,待归档,,,,,,
 Zeisel,AGImpute,10%,待归档,,,,,,
 Zeisel,CL-Impute,10%,待归档,,,,,,
-Zeisel,CDSImpute,10%,待归档,,,,,,
+Zeisel,CDSImpute,10%,已归档,0.6918611535270329,25.75189466027532,1.85987077055342,Zeisel/插补矩阵/10%/CDSImpute.npz,b69644857e1a642617f0aaf6d7b7112c3ce31270a0113fba40e02d49b495d791,e27da4700a418adeadbec2fdc67cacc93ea5571d10f0853e72e175ca193e0423
 Zeisel,AutoClass,10%,待归档,,,,,,
 Zeisel,GE-Impute,10%,待归档,,,,,,
 Zeisel,DeepImpute,10%,待归档,,,,,,
