@@ -124,7 +124,7 @@ Kolodziejczyk,AGImpute,10%,待归档,,,,,,
 Kolodziejczyk,CL-Impute,10%,待归档,,,,,,
 Kolodziejczyk,CDSImpute,10%,已归档,0.9432342265148393,3293.9748484028437,102.64456985786018,Kolodziejczyk/插补矩阵/10%/CDSImpute.npz,5a795816d4098056bf9931feea2ca44ae9d15090d7124db65dad8343eb7d03ee,79e212b2c52e810fd6d4024cefb395cc256f2aecb84baddafd641e6d25b827ed
 Kolodziejczyk,AutoClass,10%,待归档,,,,,,
-Kolodziejczyk,GE-Impute,10%,待归档,,,,,,
+Kolodziejczyk,GE-Impute,10%,已归档,0.938703947403723,3416.0960467318646,104.1462365664378,Kolodziejczyk/插补矩阵/10%/GE-Impute.npz,5a795816d4098056bf9931feea2ca44ae9d15090d7124db65dad8343eb7d03ee,933ad2825c997c4afbb08d848306b93cf5f5fc7fda83121a6930a1f6246091b3
 Kolodziejczyk,DeepImpute,10%,待归档,,,,,,
 Kolodziejczyk,scImpute,10%,待归档,,,,,,
 Kolodziejczyk,CCI,10%,待归档,,,,,,
@@ -139,7 +139,7 @@ Kolodziejczyk,AGImpute,20%,待归档,,,,,,
 Kolodziejczyk,CL-Impute,20%,待归档,,,,,,
 Kolodziejczyk,CDSImpute,20%,已归档,0.889327080361204,4539.110900937074,229.25603638066644,Kolodziejczyk/插补矩阵/20%/CDSImpute.npz,24a598ff418d326922ac78573791b11ce28250e8cb51440db6eca494bf5624c2,15e454569b90400308bd6c632717d52423dcc07dd031a2281921a0e3b680f821
 Kolodziejczyk,AutoClass,20%,待归档,,,,,,
-Kolodziejczyk,GE-Impute,20%,待归档,,,,,,
+Kolodziejczyk,GE-Impute,20%,已归档,0.8839428564158066,4636.179376789158,217.77480910257555,Kolodziejczyk/插补矩阵/20%/GE-Impute.npz,24a598ff418d326922ac78573791b11ce28250e8cb51440db6eca494bf5624c2,f499f1d9f174fb4a2e1a3a8157c7fe2dff246fcdb40cb147889a44754a8b2142
 Kolodziejczyk,DeepImpute,20%,待归档,,,,,,
 Kolodziejczyk,scImpute,20%,待归档,,,,,,
 Kolodziejczyk,CCI,20%,待归档,,,,,,
@@ -448,7 +448,7 @@ ZINB,FRMC,20%,待归档,,,,,,
 ZINB,I-Impute,20%,已归档,0.8934058409703464,75.97886660244787,10.806219427999999,ZINB/插补矩阵/20%/I-Impute.npz,12eb8da4867ec548f90da5f082007c660652bf5b3cf5b4ef982d6d17d25f3500,455554bd31248dbb29f11ffda2b51cbdbb014ae4c71dbe5d3d932c4c5e670b01
 ZINB,kNN-smoothing,20%,已归档,0.9137203954809135,1920.9215930547505,648.37086,ZINB/插补矩阵/20%/kNN-smoothing.npz,12eb8da4867ec548f90da5f082007c660652bf5b3cf5b4ef982d6d17d25f3500,50ef01e93ad85d0629ff0ec8e6cb8c16540cd0aed2ce1ac8e19ce43ce5383420
 ZINB,scDDI,20%,待归档,,,,,,
-ZINB,Sanqi_CGCG,20%,待归档,,,,,,
+ZINB,Sanqi_CGCG,20%,已归档,0.9785115804325478,35.42769005057547,4.753689214236042,ZINB/插补矩阵/20%/Sanqi_CGCG.npz,12eb8da4867ec548f90da5f082007c660652bf5b3cf5b4ef982d6d17d25f3500,230eed26042c63434863ba6f2d3bcd7119bcab3f92d7ff7c727fff5fa4e5f422
 ZINB,AcImpute,30%,已归档,0.945295507606968,70.73401466045225,15.146160097206586,ZINB/插补矩阵/30%/AcImpute.npz,f80425394fdb4b246911bc6897812b9bcfab9d2ee5c23b6c54d24f6b576544e4,e674b1bc2347ad1c33b2e0e14dd52bad998ab1e8f886bc1f2b371fbb259a8a69
 ZINB,AGImpute,30%,待归档,,,,,,
 ZINB,CL-Impute,30%,已归档,0.9656131355727626,44.132812643768276,6.806921695989609,ZINB/插补矩阵/30%/CL-Impute.npz,f80425394fdb4b246911bc6897812b9bcfab9d2ee5c23b6c54d24f6b576544e4,e8d7196e3b40bb130c197a8ca35af7e08a91a127ec12f488db43a30a15c8930c
