@@ -37,7 +37,7 @@ Dataset1,AutoClass,30%,待归档,,,,,,
 Dataset1,GE-Impute,30%,待归档,,,,,,
 Dataset1,DeepImpute,30%,待归档,,,,,,
 Dataset1,scImpute,30%,待归档,,,,,,
-Dataset1,CCI,30%,待归档,,,,,,
+Dataset1,CCI,30%,已归档,0.9839509479931482,30.109245911925164,5.179413951844675,Dataset1/插补矩阵/30%/CCI.npz,18e064fbc68ff2c8e0b0745a320aedfdebfb52a764d476c3a1202caac8d7fbca,00fd3ff79a84bb498f171e1ee6e5d85354b4392d6fc97bd811ac7499c5643299
 Dataset1,MAGIC,30%,已归档,0.9594274371608746,74.01329833120948,22.312929484667436,Dataset1/插补矩阵/30%/MAGIC.npz,18e064fbc68ff2c8e0b0745a320aedfdebfb52a764d476c3a1202caac8d7fbca,83fce8ebe6999e8a15227f13646b48648e192f599cf4214470ceb1d8141d8ea2
 Dataset1,FRMC,30%,待归档,,,,,,
 Dataset1,I-Impute,30%,已归档,0.8302600388938796,95.64654495288659,17.096213662,Dataset1/插补矩阵/30%/I-Impute.npz,18e064fbc68ff2c8e0b0745a320aedfdebfb52a764d476c3a1202caac8d7fbca,638b9623e2cd42d1040ae0feb24162636dc2ada5443c336c98e0fbba92dc4aa6
