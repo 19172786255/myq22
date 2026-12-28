@@ -169,7 +169,7 @@ Kolodziejczyk,AGImpute,40%,待归档,,,,,,
 Kolodziejczyk,CL-Impute,40%,待归档,,,,,,
 Kolodziejczyk,CDSImpute,40%,已归档,0.7606250663820482,6449.372044105062,486.668293191267,Kolodziejczyk/插补矩阵/40%/CDSImpute.npz,3b4b880a5507bad48b19447c5769bb57f3fc03895abf859cd7f71787f00b2c57,187ba57517a534bb808dcf6de54b7d9de15ac3593ec11fb24de477b6f08a10c5
 Kolodziejczyk,AutoClass,40%,待归档,,,,,,
-Kolodziejczyk,GE-Impute,40%,待归档,,,,,,
+Kolodziejczyk,GE-Impute,40%,已归档,0.7555224690740465,6504.091510491059,487.6907235221824,Kolodziejczyk/插补矩阵/40%/GE-Impute.npz,3b4b880a5507bad48b19447c5769bb57f3fc03895abf859cd7f71787f00b2c57,71bd4855b3035fa95e579c3c832e62da7c6684156a3b0ebea54f97f483f012d5
 Kolodziejczyk,DeepImpute,40%,待归档,,,,,,
 Kolodziejczyk,scImpute,40%,待归档,,,,,,
 Kolodziejczyk,CCI,40%,待归档,,,,,,
@@ -310,7 +310,7 @@ Time,scImpute,10%,待归档,,,,,,
 Time,CCI,10%,待归档,,,,,,
 Time,MAGIC,10%,已归档,0.9044427460803957,270.4104360826053,66.74737356724926,Time/插补矩阵/10%/MAGIC.npz,0fca2c2f67fcc785c93d8c468f60663d5536da5dcf35a33343dabdf048e15eca,4e1e249d3b8175fbb8adefd423a0a8fc6938a987294a827cd58ba695e0f4ebeb
 Time,FRMC,10%,待归档,,,,,,
-Time,I-Impute,10%,待归档,,,,,,
+Time,I-Impute,10%,已归档,0.9586163961832715,170.34602612796857,9.214501856860158,Time/插补矩阵/10%/I-Impute.npz,0fca2c2f67fcc785c93d8c468f60663d5536da5dcf35a33343dabdf048e15eca,1c15ab57eeee9624b50c6e928c8dc357e3b0ca93ffa89f77c7c063a42f4f2b33
 Time,kNN-smoothing,10%,已归档,0.8579590833297721,6690.3988644180035,1234.5395582387862,Time/插补矩阵/10%/kNN-smoothing.npz,0fca2c2f67fcc785c93d8c468f60663d5536da5dcf35a33343dabdf048e15eca,7ec385f85fbbb4f6575d5ac0b4238bc05c405d96c815f15952597b484cad7478
 Time,scDDI,10%,待归档,,,,,,
 Time,Sanqi_CGCG,10%,待归档,,,,,,
