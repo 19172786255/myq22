@@ -10,7 +10,7 @@ def book(df,file):
   for title,cols in [('直接输入',list(df.columns[:7])),('文件核验',list(df.columns[:4])+list(df.columns[7:]))]:
    table=df[cols].copy()
    if title=='直接输入':
-    table['替换方法配置']=table['方法'].map({'ALRA':'自动选秩, q=10','DrImpute':'nstart=10, k=10–15'}).fillna('')
+    table['替换方法配置']=table['方法'].map({'SAVER-null':'null.model=TRUE','ALRA':'自动选秩, q=10','DrImpute':'nstart=10, k=10–15'}).fillna('')
    table.to_excel(w,sheet_name=title,index=False)
    s=w.sheets[title];s.freeze_panes='D2';s.auto_filter.ref=s.dimensions
    for i,c in enumerate(s.columns):
@@ -29,7 +29,7 @@ else:
  for k in ('路径','输入SHA256','预测SHA256'):df[k]=''
 assert len(df)==540 and not df.duplicated(['数据集','方法','遮蔽率']).any()
 changes=set()
-for old,new in [('AGImpute','ALRA'),('scDDI','DrImpute')]:
+for old,new in [('AGImpute','ALRA'),('scDDI','DrImpute'),('scImpute','SAVER-null')]:
  mask=df['方法'].eq(old)
  if mask.any():
   assert mask.sum()==36 and df.loc[mask,'状态'].eq('待归档').all() and not df['方法'].eq(new).any()

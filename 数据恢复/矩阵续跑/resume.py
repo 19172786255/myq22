@@ -2,11 +2,14 @@ import numpy as np,pandas as pd,os,sys,tempfile,random,subprocess
 from pathlib import Path
 data=Path('../myq22/数据恢复')
 def run(m,f,a,t):
+ if m=='SAVER-null':
+  subprocess.run(['r/bin/Rscript','code/saver_null.R',str(f),t],check=True)
+  return np.fromfile(t+'/result').reshape(a.shape,order='F')
  if m in ('ALRA','DrImpute'):
   subprocess.run(['r/bin/Rscript','code/replacements.R',m,str(f),t],check=True)
   return np.fromfile(t+'/result').reshape(a.shape,order='F')
- if m in ('AGImpute','scDDI'):raise ValueError('Retired method')
- if m not in ("scImpute","CCI","DeepImpute"):
+ if m in ('AGImpute','scDDI','scImpute'):raise ValueError('Retired method')
+ if m not in ("CCI","DeepImpute"):
   from others import run as other
   result=other(m,a,f)
   if isinstance(result,pd.DataFrame):assert result.index.equals(a.index) and result.columns.equals(a.columns)
