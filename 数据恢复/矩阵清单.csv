@@ -58,11 +58,11 @@ Dataset1,FRMC,40%,待归档,,,,,,
 Dataset1,I-Impute,40%,待归档,,,,,,
 Dataset1,kNN-smoothing,40%,已归档,0.8823184034586311,1528.9532287503107,493.923402,Dataset1/插补矩阵/40%/kNN-smoothing.npz,f5f9589e30dccb1114c4b737d96f24b95c2b6f0a3f8c7d2633593392cfcaaf84,97f24f74b95a7e4f9cd45748ebedfe6c552807bb901e4a717041098eb672040a
 Dataset1,scDDI,40%,待归档,,,,,,
-Dataset1,Sanqi_CGCG,40%,待归档,,,,,,
+Dataset1,Sanqi_CGCG,40%,已归档,0.9745923675080026,40.437382661724435,7.804518358639923,Dataset1/插补矩阵/40%/Sanqi_CGCG.npz,f5f9589e30dccb1114c4b737d96f24b95c2b6f0a3f8c7d2633593392cfcaaf84,3409b9eb3649ff86a97c0f72eeae0dc9fe4537ab2a4380fcfe94fa5b9aeb00b5
 Klein,AcImpute,10%,待归档,,,,,,
 Klein,AGImpute,10%,待归档,,,,,,
 Klein,CL-Impute,10%,待归档,,,,,,
-Klein,CDSImpute,10%,待归档,,,,,,
+Klein,CDSImpute,10%,已归档,0.9753130824769369,2.068574639584221,0.8247943026951727,Klein/插补矩阵/10%/CDSImpute.npz,50897ad8bb0bf707071c511d74f818bd36afd472459b439f965f8452b60d19dd,ae8f4f1d3b9da97e8e7a6d754692dafd9b28024240aa735f7dc7adff6913eba1
 Klein,AutoClass,10%,待归档,,,,,,
 Klein,GE-Impute,10%,待归档,,,,,,
 Klein,DeepImpute,10%,待归档,,,,,,
