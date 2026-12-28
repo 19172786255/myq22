@@ -8,7 +8,18 @@ if(args[1]=='ALRA'){
   if(is.null(colnames(v))) colnames(v)=colnames(x)
 }else if(args[1]=='DrImpute'){
   library(DrImpute)
-  v=DrImpute(x,mc.cores=1)
+  # Local functions only, leaving the installed package unchanged.
+  e=new.env(parent=asNamespace("DrImpute"))
+  for(n in c("DrImpute","estimate.expression","kmeans2")){
+    fn=get(n,asNamespace("DrImpute"))
+    environment(fn)=e
+    e[[n]]=fn
+  }
+  e$kmeans=function(x, centers, iter.max, nstart){
+    stopifnot(nstart==1000)
+    stats::kmeans(x, centers=centers, iter.max=iter.max, nstart=10)
+  }
+  v=e$DrImpute(x,mc.cores=1)
 }else stop('Unknown method')
 stopifnot(identical(dimnames(v),dimnames(x)),all(is.finite(v)))
 writeBin(as.double(v),file.path(args[3],'result'))

@@ -8,7 +8,10 @@ def book(df,file):
  tmp=file.with_suffix('.tmp.xlsx')
  with pd.ExcelWriter(tmp,engine='openpyxl') as w:
   for title,cols in [('直接输入',list(df.columns[:7])),('文件核验',list(df.columns[:4])+list(df.columns[7:]))]:
-   df[cols].to_excel(w,sheet_name=title,index=False)
+   table=df[cols].copy()
+   if title=='直接输入':
+    table['替换方法配置']=table['方法'].map({'ALRA':'自动选秩, q=10','DrImpute':'nstart=10, k=10–15'}).fillna('')
+   table.to_excel(w,sheet_name=title,index=False)
    s=w.sheets[title];s.freeze_panes='D2';s.auto_filter.ref=s.dimensions
    for i,c in enumerate(s.columns):
     s.column_dimensions[c[0].column_letter].width=72 if i>=4 and title=='文件核验' else 20
@@ -33,6 +36,13 @@ for old,new in [('AGImpute','ALRA'),('scDDI','DrImpute')]:
   changes.update(df.loc[mask,'数据集'])
   df.loc[mask,'方法']=new
 assert df.groupby('方法').size().eq(36).all() and df['方法'].nunique()==15
+if path.exists():
+ from openpyxl import load_workbook
+ summary=base/'直接输入汇总.xlsx'
+ if summary.exists():
+  wb=load_workbook(summary,read_only=True)
+  if wb.worksheets[0]['H1'].value!='替换方法配置': changes.update(df['数据集'])
+  wb.close()
 batch_bytes=0
 last_name=None
 last_input=None
