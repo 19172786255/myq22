@@ -304,7 +304,7 @@ Time,AGImpute,10%,待归档,,,,,,
 Time,CL-Impute,10%,已归档,0.9839552154100426,106.97167555305327,16.231332304160144,Time/插补矩阵/10%/CL-Impute.npz,0fca2c2f67fcc785c93d8c468f60663d5536da5dcf35a33343dabdf048e15eca,5b7ce627d9a3ecaa6de71dc4d7df8d9db3c63e40be70570fd9e4bad4c44694bc
 Time,CDSImpute,10%,已归档,0.9749223078263385,133.3398520267945,16.144715278397832,Time/插补矩阵/10%/CDSImpute.npz,0fca2c2f67fcc785c93d8c468f60663d5536da5dcf35a33343dabdf048e15eca,c9833121ee02b557a814a35d9fecbf0566be832db126bac0c4155b8a6de71324
 Time,AutoClass,10%,待归档,,,,,,
-Time,GE-Impute,10%,待归档,,,,,,
+Time,GE-Impute,10%,已归档,0.9705312263584862,144.17710771382667,13.615068456370315,Time/插补矩阵/10%/GE-Impute.npz,0fca2c2f67fcc785c93d8c468f60663d5536da5dcf35a33343dabdf048e15eca,74d7ab2eeeea93794122382f0190ad19c6070c1f3b6b879383194ecd75cd0034
 Time,DeepImpute,10%,待归档,,,,,,
 Time,scImpute,10%,待归档,,,,,,
 Time,CCI,10%,待归档,,,,,,
