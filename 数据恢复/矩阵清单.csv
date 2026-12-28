@@ -43,7 +43,7 @@ Dataset1,FRMC,30%,待归档,,,,,,
 Dataset1,I-Impute,30%,待归档,,,,,,
 Dataset1,kNN-smoothing,30%,已归档,0.9026257340524567,1742.2114700133277,579.63247,Dataset1/插补矩阵/30%/kNN-smoothing.npz,18e064fbc68ff2c8e0b0745a320aedfdebfb52a764d476c3a1202caac8d7fbca,2bd0f07db969ee542b3f52a500eb792a53437f4b202f5e546b8a748ac05e468f
 Dataset1,scDDI,30%,待归档,,,,,,
-Dataset1,Sanqi_CGCG,30%,待归档,,,,,,
+Dataset1,Sanqi_CGCG,30%,已归档,0.9784122677523803,36.54804997932816,6.041555556765672,Dataset1/插补矩阵/30%/Sanqi_CGCG.npz,18e064fbc68ff2c8e0b0745a320aedfdebfb52a764d476c3a1202caac8d7fbca,41165b88a813a2aaefacfcf6d6c5f4bb5b0734392bbf4b37d2812c1d1b5edcf7
 Dataset1,AcImpute,40%,待归档,,,,,,
 Dataset1,AGImpute,40%,待归档,,,,,,
 Dataset1,CL-Impute,40%,已归档,0.9519965273931529,52.829961783089445,9.313749798412323,Dataset1/插补矩阵/40%/CL-Impute.npz,f5f9589e30dccb1114c4b737d96f24b95c2b6f0a3f8c7d2633593392cfcaaf84,230582da0365c5ad01948c95754b0ca37bbd2d1ec5e425ec9445084907234b14
@@ -95,7 +95,7 @@ Klein,CL-Impute,30%,待归档,,,,,,
 Klein,CDSImpute,30%,待归档,,,,,,
 Klein,AutoClass,30%,待归档,,,,,,
 Klein,GE-Impute,30%,待归档,,,,,,
-Klein,DeepImpute,30%,待归档,,,,,,
+Klein,DeepImpute,30%,已归档,0.9623018757900139,2.4426265837503864,0.907834484938334,Klein/插补矩阵/30%/DeepImpute.npz,f0159d1a9ad6ece7b0e1b6b90f6e3199b26bffa0e085c19a36d1e22478dd5cf1,bf79380583c3b153d034c195e8f5a6b1a62523032ce2aec6a7949804eb163b1d
 Klein,scImpute,30%,待归档,,,,,,
 Klein,CCI,30%,待归档,,,,,,
 Klein,MAGIC,30%,待归档,,,,,,
@@ -181,7 +181,7 @@ Kolodziejczyk,scDDI,40%,待归档,,,,,,
 Kolodziejczyk,Sanqi_CGCG,40%,待归档,,,,,,
 Mixture,AcImpute,10%,待归档,,,,,,
 Mixture,AGImpute,10%,待归档,,,,,,
-Mixture,CL-Impute,10%,待归档,,,,,,
+Mixture,CL-Impute,10%,已归档,0.9934966240314641,19.995232544954707,1.7575213723974228,Mixture/插补矩阵/10%/CL-Impute.npz,3c1413b36b827ba81ce862bcc64bad95e4b1603730c880b5c0f94da73cb82fe1,9ce12fe306788a5d334af4507e36feb4b4b7ea60d4dbc0c596946c4cbbb08fa0
 Mixture,CDSImpute,10%,已归档,0.9905942227595725,23.97964068274301,2.2298643664033353,Mixture/插补矩阵/10%/CDSImpute.npz,3c1413b36b827ba81ce862bcc64bad95e4b1603730c880b5c0f94da73cb82fe1,c7f2b92e199e817f368baa79ae06e9f6ec6f5a91b891408dae1d8bc352489592
 Mixture,AutoClass,10%,待归档,,,,,,
 Mixture,GE-Impute,10%,待归档,,,,,,
