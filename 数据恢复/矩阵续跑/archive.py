@@ -26,6 +26,9 @@ else:
  for k in ('路径','输入SHA256','预测SHA256'):df[k]=''
 assert len(df)==540 and not df.duplicated(['数据集','方法','遮蔽率']).any()
 changes=set()
+batch_bytes=0
+last_name=None
+last_input=None
 for i,row in df.iterrows():
  name,m,p=row.iloc[:3]
  dest=base/name/'插补矩阵'/p/(m+'.npz')
@@ -35,7 +38,13 @@ for i,row in df.iterrows():
  f=Path('pred')/f'{m}_{name}_{p[:-1]}.npy'
  if not f.exists():continue
  inp=base/name/f'dropout{p[:-1]}.csv'
- a=pd.read_csv(inp,index_col=0);y=pd.read_csv(base/name/'true_data.csv',index_col=0)
+ if last_name!=name:
+  y=pd.read_csv(base/name/'true_data.csv',index_col=0)
+  last_name=name
+ if inp!=last_input:
+  a=pd.read_csv(inp,index_col=0)
+  in_hash=digest(inp.read_bytes())
+  last_input=inp
  v=np.load(f,allow_pickle=False)
  assert y.index.equals(a.index) and y.columns.equals(a.columns) and v.shape==a.shape and np.isfinite(v).all()
  dest.parent.mkdir(parents=True,exist_ok=True)
@@ -46,10 +55,11 @@ for i,row in df.iterrows():
   assert np.array_equal(v,z['prediction'])
   score=metrics(z['prediction'],y.values)
  tmp.replace(dest)
- df.iloc[i,3:]=['已归档']+score+[str(dest.relative_to(base)),digest(inp.read_bytes()),digest(v)]
+ df.iloc[i,3:]=['已归档']+score+[str(dest.relative_to(base)),in_hash,digest(v)]
  changes.add(name)
  print(name,p,m,score,flush=True)
- if len(changes)>2:break
+ batch_bytes+=dest.stat().st_size
+ if batch_bytes>=100*1024**2:break
 if changes or not path.exists():
  for name,g in df.groupby('数据集'):
   if name in changes or not path.exists():book(g,base/name/'直接输入指标.xlsx')
