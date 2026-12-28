@@ -203,7 +203,7 @@ Mixture,GE-Impute,20%,待归档,,,,,,
 Mixture,DeepImpute,20%,待归档,,,,,,
 Mixture,scImpute,20%,待归档,,,,,,
 Mixture,CCI,20%,待归档,,,,,,
-Mixture,MAGIC,20%,待归档,,,,,,
+Mixture,MAGIC,20%,已归档,0.9687929958971759,58.175705399071525,16.71719609062581,Mixture/插补矩阵/20%/MAGIC.npz,7064587166937c8cb25d9f5e787ac0750a200dfbe6bc2356086cab2ce8800334,0b75fb3ccfa5c373926d18cdcbed65f7b1bb744806ef859a8bed3930c9bdd429
 Mixture,FRMC,20%,待归档,,,,,,
 Mixture,I-Impute,20%,待归档,,,,,,
 Mixture,kNN-smoothing,20%,已归档,0.921619135638458,2070.9067727428,661.146444,Mixture/插补矩阵/20%/kNN-smoothing.npz,7064587166937c8cb25d9f5e787ac0750a200dfbe6bc2356086cab2ce8800334,7060e63a2a683d30483e3088bff2963842171d32caa98d6090a640b7182ed60e
@@ -361,7 +361,7 @@ Time,scDDI,40%,待归档,,,,,,
 Time,Sanqi_CGCG,40%,待归档,,,,,,
 Type,AcImpute,10%,待归档,,,,,,
 Type,AGImpute,10%,待归档,,,,,,
-Type,CL-Impute,10%,待归档,,,,,,
+Type,CL-Impute,10%,已归档,0.98336221606333,481.07611642534636,39.6735401566231,Type/插补矩阵/10%/CL-Impute.npz,23841167b2e966b7132523897952aa5700fa0b8f780fa3c570bd696aba087249,33f6cfda844fafe4086fdcfb25d0e5c19d1a014bb7dbc6ff8e417d97e4b032c4
 Type,CDSImpute,10%,已归档,0.9835507927203992,478.90650010665956,31.50981453597541,Type/插补矩阵/10%/CDSImpute.npz,23841167b2e966b7132523897952aa5700fa0b8f780fa3c570bd696aba087249,5fd291bd5e37aa314a3d7d5bdb6cc0abba081c1b8fe8939d10c3e9b7511bee01
 Type,AutoClass,10%,待归档,,,,,,
 Type,GE-Impute,10%,待归档,,,,,,
@@ -512,7 +512,7 @@ Zeisel,Sanqi_CGCG,20%,待归档,,,,,,
 Zeisel,AcImpute,30%,待归档,,,,,,
 Zeisel,AGImpute,30%,待归档,,,,,,
 Zeisel,CL-Impute,30%,待归档,,,,,,
-Zeisel,CDSImpute,30%,待归档,,,,,,
+Zeisel,CDSImpute,30%,已归档,0.9122554016353052,11.064324619455784,2.0566056443724943,Zeisel/插补矩阵/30%/CDSImpute.npz,f87c592848951c531324b05a3f95fb777bb8949e0363640a437d6b7676625613,999a1fadad5821a44df5650b1c1366a3129d81de239efb7e8fc2a5d67b815cb2
 Zeisel,AutoClass,30%,待归档,,,,,,
 Zeisel,GE-Impute,30%,待归档,,,,,,
 Zeisel,DeepImpute,30%,待归档,,,,,,
