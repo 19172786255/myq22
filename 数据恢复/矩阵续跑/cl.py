@@ -22,5 +22,6 @@ def run(name,p):
   np.save(dest.with_suffix('.tmp.npy'),v)
   dest.with_suffix('.tmp.npy').replace(dest)
   print('DONE',name,p,flush=True)
-for n in sys.argv[1:]:
- for p in [10,20,30,40]:run(n,p)
+if __name__=='__main__':
+ for n in sys.argv[1:]:
+  for p in [10,20,30,40]:run(n,p)
