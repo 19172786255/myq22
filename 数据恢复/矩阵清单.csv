@@ -398,7 +398,7 @@ Type,GE-Impute,30%,待归档,,,,,,
 Type,DeepImpute,30%,待归档,,,,,,
 Type,scImpute,30%,待归档,,,,,,
 Type,CCI,30%,待归档,,,,,,
-Type,MAGIC,30%,待归档,,,,,,
+Type,MAGIC,30%,已归档,0.8283233388576113,1520.5137855173095,217.03623649664075,Type/插补矩阵/30%/MAGIC.npz,bbb1463e9c196efbf2b72f9bf113d5b099c6aac73f5091b216528fc04804e4b1,4115043fb726310b66454cb6b2c4de9dfa0f28b29f54a811908c73156929b056
 Type,FRMC,30%,待归档,,,,,,
 Type,I-Impute,30%,待归档,,,,,,
 Type,kNN-smoothing,30%,已归档,0.771933375824386,26114.655593217693,2910.993156514286,Type/插补矩阵/30%/kNN-smoothing.npz,bbb1463e9c196efbf2b72f9bf113d5b099c6aac73f5091b216528fc04804e4b1,bb124fc9e8925f78fdab0190cb9a7ebd36e89c01adf9f36af9d9b6d1bc61ed22
