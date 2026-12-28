@@ -154,7 +154,7 @@ Kolodziejczyk,AGImpute,30%,待归档,,,,,,
 Kolodziejczyk,CL-Impute,30%,待归档,,,,,,
 Kolodziejczyk,CDSImpute,30%,已归档,0.8257195113359324,5600.488451205105,359.3285128138883,Kolodziejczyk/插补矩阵/30%/CDSImpute.npz,abfba342a3eeb8b6da571121a6638a5f34a3ac4b257200a627db7c9a7fe31035,9833da730d3f940f8e842e4dff113f9143644e35d6e8b23b5158150fc5a4ba9f
 Kolodziejczyk,AutoClass,30%,待归档,,,,,,
-Kolodziejczyk,GE-Impute,30%,待归档,,,,,,
+Kolodziejczyk,GE-Impute,30%,已归档,0.8239832125496614,5621.183343219263,343.1659322414977,Kolodziejczyk/插补矩阵/30%/GE-Impute.npz,abfba342a3eeb8b6da571121a6638a5f34a3ac4b257200a627db7c9a7fe31035,6ae5593c5d76eb0be93da0a9ddadbb801fada7d48b00856401ffc4d8785f549c
 Kolodziejczyk,DeepImpute,30%,待归档,,,,,,
 Kolodziejczyk,scImpute,30%,待归档,,,,,,
 Kolodziejczyk,CCI,30%,待归档,,,,,,
