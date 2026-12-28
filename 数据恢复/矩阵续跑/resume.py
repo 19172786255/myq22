@@ -44,6 +44,16 @@ def run(m,f,a,t):
   x[i,j]=x[i,train[np.lexsort((train,abs(train-j)))[0]]]
  return x
 m,name,p=sys.argv[1:]
+import fcntl
+Path('locks').mkdir(exist_ok=True)
+lock=open(f'locks/{m}_{name}_{p}','a')
+try:
+ fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+except BlockingIOError:
+ print('Already running',m,name,p)
+ sys.exit(0)
+if Path(f'pred/{m}_{name}_{p}.npy').exists() or (data/name/'插补矩阵'/(p+'%')/(m+'.npz')).exists():
+ sys.exit(0)
 np.random.seed(42);random.seed(42)
 f=data/name/f'dropout{p}.csv'
 a=pd.read_csv(f,index_col=0).astype(float)
