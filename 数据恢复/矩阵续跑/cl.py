@@ -4,7 +4,7 @@ sys.path.insert(0,'Imputation-for-scRNA-seq-main/src')
 from CLIMP import CLImputeUtils as u
 def run(name,p):
  dest=Path('pred')/f'CL-Impute_{name}_{p}.npy'
- if dest.exists():return
+ if dest.exists() or (Path("../myq22/数据恢复")/name/"插补矩阵"/f"{p}%"/"CL-Impute.npz").exists():return
  print('START',name,p,flush=True)
  random.seed(42);torch.manual_seed(42);np.random.seed(42)
  data,cells,genes=u.load_data(Path('../myq22/数据恢复')/name/f'dropout{p}.csv')
