@@ -7,7 +7,8 @@ from evaluate import metrics,book
 path=root/'指标明细.csv'
 df=pd.read_csv(path,float_precision='round_trip')
 assert len(df)==576 and not df.duplicated(['数据集','方法','遮蔽率']).any()
-changed=set()
+changed=set(df.loc[df.状态=='待确认来源','数据集'])
+df.loc[df.状态=='待确认来源','状态']='尚未完成'
 for i,row in df.iterrows():
  name,m,p=row.iloc[:3]
  if row.iloc[3]=='已完成':continue

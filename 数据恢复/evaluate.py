@@ -44,7 +44,7 @@ def main():
     found=m=='Input' or path.is_file()
     info=[name,m,p+'%']
     if not found:
-     rows.append(info+['待确认来源' if m=='CL-Impute' else '尚未完成']+[None]*8)
+     rows.append(info+['尚未完成']+[None]*8)
      continue
     stamp=path.stat().st_mtime_ns if m!='Input' else 0
     if data.get(key,[None])[0]!=stamp:
