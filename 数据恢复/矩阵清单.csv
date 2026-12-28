@@ -301,14 +301,14 @@ NB,scDDI,40%,待归档,,,,,,
 NB,Sanqi_CGCG,40%,待归档,,,,,,
 Time,AcImpute,10%,待归档,,,,,,
 Time,AGImpute,10%,待归档,,,,,,
-Time,CL-Impute,10%,待归档,,,,,,
+Time,CL-Impute,10%,已归档,0.9839552154100426,106.97167555305327,16.231332304160144,Time/插补矩阵/10%/CL-Impute.npz,0fca2c2f67fcc785c93d8c468f60663d5536da5dcf35a33343dabdf048e15eca,5b7ce627d9a3ecaa6de71dc4d7df8d9db3c63e40be70570fd9e4bad4c44694bc
 Time,CDSImpute,10%,已归档,0.9749223078263385,133.3398520267945,16.144715278397832,Time/插补矩阵/10%/CDSImpute.npz,0fca2c2f67fcc785c93d8c468f60663d5536da5dcf35a33343dabdf048e15eca,c9833121ee02b557a814a35d9fecbf0566be832db126bac0c4155b8a6de71324
 Time,AutoClass,10%,待归档,,,,,,
 Time,GE-Impute,10%,待归档,,,,,,
 Time,DeepImpute,10%,待归档,,,,,,
 Time,scImpute,10%,待归档,,,,,,
 Time,CCI,10%,待归档,,,,,,
-Time,MAGIC,10%,待归档,,,,,,
+Time,MAGIC,10%,已归档,0.9044427460803957,270.4104360826053,66.74737356724926,Time/插补矩阵/10%/MAGIC.npz,0fca2c2f67fcc785c93d8c468f60663d5536da5dcf35a33343dabdf048e15eca,4e1e249d3b8175fbb8adefd423a0a8fc6938a987294a827cd58ba695e0f4ebeb
 Time,FRMC,10%,待归档,,,,,,
 Time,I-Impute,10%,待归档,,,,,,
 Time,kNN-smoothing,10%,已归档,0.8579590833297721,6690.3988644180035,1234.5395582387862,Time/插补矩阵/10%/kNN-smoothing.npz,0fca2c2f67fcc785c93d8c468f60663d5536da5dcf35a33343dabdf048e15eca,7ec385f85fbbb4f6575d5ac0b4238bc05c405d96c815f15952597b484cad7478
