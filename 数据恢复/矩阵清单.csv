@@ -38,7 +38,7 @@ Dataset1,GE-Impute,30%,待归档,,,,,,
 Dataset1,DeepImpute,30%,待归档,,,,,,
 Dataset1,scImpute,30%,待归档,,,,,,
 Dataset1,CCI,30%,待归档,,,,,,
-Dataset1,MAGIC,30%,待归档,,,,,,
+Dataset1,MAGIC,30%,已归档,0.9594274371608746,74.01329833120948,22.312929484667436,Dataset1/插补矩阵/30%/MAGIC.npz,18e064fbc68ff2c8e0b0745a320aedfdebfb52a764d476c3a1202caac8d7fbca,83fce8ebe6999e8a15227f13646b48648e192f599cf4214470ceb1d8141d8ea2
 Dataset1,FRMC,30%,待归档,,,,,,
 Dataset1,I-Impute,30%,待归档,,,,,,
 Dataset1,kNN-smoothing,30%,已归档,0.9026257340524567,1742.2114700133277,579.63247,Dataset1/插补矩阵/30%/kNN-smoothing.npz,18e064fbc68ff2c8e0b0745a320aedfdebfb52a764d476c3a1202caac8d7fbca,2bd0f07db969ee542b3f52a500eb792a53437f4b202f5e546b8a748ac05e468f
@@ -436,7 +436,7 @@ ZINB,scDDI,10%,待归档,,,,,,
 ZINB,Sanqi_CGCG,10%,待归档,,,,,,
 ZINB,AcImpute,20%,待归档,,,,,,
 ZINB,AGImpute,20%,待归档,,,,,,
-ZINB,CL-Impute,20%,待归档,,,,,,
+ZINB,CL-Impute,20%,已归档,0.9820760514613274,31.82945175557372,4.15334307249403,ZINB/插补矩阵/20%/CL-Impute.npz,12eb8da4867ec548f90da5f082007c660652bf5b3cf5b4ef982d6d17d25f3500,3942e57a92e101e164ef8454f5ae854adba90d7cd489289e6c99ceb5c324adb2
 ZINB,CDSImpute,20%,已归档,0.9759470540334116,36.80059129752147,4.773337635880078,ZINB/插补矩阵/20%/CDSImpute.npz,12eb8da4867ec548f90da5f082007c660652bf5b3cf5b4ef982d6d17d25f3500,dc17532865dcd0ba9b51228e9b6865079c14fe3706fa03a0ad7144312ca5aaa7
 ZINB,AutoClass,20%,待归档,,,,,,
 ZINB,GE-Impute,20%,待归档,,,,,,
