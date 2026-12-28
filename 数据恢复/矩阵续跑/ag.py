@@ -18,6 +18,8 @@ def ag(a):
 """+code[end:]
  with tempfile.TemporaryDirectory(dir='.') as t:
   a.T.to_csv(t+'/input.csv')
+  from ag_fast import optimized_source
+  Path(t,'StatisticalLearningModule.py').write_text(optimized_source())
   Path(t,'agrun.py').write_text(code)
   env=dict(os.environ,PYTHONPATH=str(Path('AGImpute').resolve()))
   subprocess.run([sys.executable,'-u',t+'/agrun.py','--file_c',t+'/','--file_model',t+'/','--outdir',t,'--name','input','--img_size','8','--epochs_g','10','--batch_size','4','--feature_gene_num',str(len(a))],env=env,check=True)
