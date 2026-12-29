@@ -1,0 +1,14 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.5.2
+scanpy==1.10.4
+anndata==0.12.19
+numba==0.68.1
+umap-learn==0.5.7
+pynndescent==0.8.2
+openpyxl==3.1.5
+h5py==3.16.0
+llvmlite==0.50.0
+xlsxwriter==3.2.9
+matplotlib==3.10.8
